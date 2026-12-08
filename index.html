@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vitrine de materiais · Protocolo Vida Longa</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#14241b;color:#fff8e7;font:1rem system-ui,sans-serif}
+main{width:min(1100px,calc(100% - 36px));margin:auto;padding:clamp(32px,7vw,84px) 0}
+section + section{margin-top:42px}
+h1,h2,h3{font-family:Georgia,serif}
+h1{margin:0 0 28px;font-size:clamp(2.4rem,7vw,5rem);line-height:1.05}
+h2{font-size:1.6rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}
+article{display:flex;align-items:end;min-height:155px;padding:22px;border-radius:12px;border:1px solid #f5e1ac40;background:linear-gradient(15deg,#121a13,var(--cover))}
+article h2,article h3{margin:0;font-size:clamp(1.25rem,3vw,1.7rem)}
+.feature article{min-height:220px}
+</style>
+</head>
+<body>
+<main>
+<h1>Materiais</h1>
+<section class="feature" aria-label="Guia principal">
+<article style="--cover:#40543c"><h2>Protocolo Vida Longa</h2></article>
+</section>
+<section aria-labelledby="bonus">
+<h2 id="bonus">Bónus</h2>
+<div class="grid">
+<article style="--cover:#675342"><h3>Guia de Substituições Inteligentes</h3></article>
+<article style="--cover:#465d52"><h3>Preparação em Lote</h3></article>
+<article style="--cover:#785442"><h3>7 Dias Sem Choque</h3></article>
+<article style="--cover:#535b37"><h3>O Que Não Dar</h3></article>
+<article style="--cover:#694d59"><h3>Checklist de Sinais de Alerta</h3></article>
+<article style="--cover:#406066"><h3>Lista de Compras Low Cost</h3></article>
+</div>
+</section>
+</main>
+</body>
+</html>
